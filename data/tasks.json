@@ -1,0 +1,47 @@
+[
+  {
+    "id": "d10a0000-0000-4000-8000-000000000001",
+    "title": "Prepare presentation",
+    "description": "Create slides",
+    "status": "todo",
+    "dueDate": "2027-01-10",
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "d10a0000-0000-4000-8000-000000000002",
+    "title": "Study Express",
+    "description": "Learn routing",
+    "status": "in-progress",
+    "dueDate": "2027-01-11",
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "d10a0000-0000-4000-8000-000000000003",
+    "title": "Read lecture",
+    "description": "Review MVC",
+    "status": "done",
+    "dueDate": "2027-01-12",
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "d10a0000-0000-4000-8000-000000000004",
+    "title": "Test API",
+    "description": "Use Postman",
+    "status": "todo",
+    "dueDate": "2027-01-13",
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "d10a0000-0000-4000-8000-000000000005",
+    "title": "Practice coding",
+    "description": "Prepare for defense",
+    "status": "in-progress",
+    "dueDate": "2027-01-14",
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  }
+]
